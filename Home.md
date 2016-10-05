@@ -9,4 +9,4 @@ It was born from the initiative of some mad brewers belonging to ["Il Forum Dell
 
 ## Programming guidelines
 
-In the following page are reported some guidelines useful for who wants to contribute to TUBS development
+In the [Programming Guidelines](Programming Guidelines) page are reported some guidelines useful for who wants to contribute to TUBS development
