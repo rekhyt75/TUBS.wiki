@@ -31,6 +31,6 @@ The following code is NOT valid.
 because the value of c is 0.009999999999999998 
 and must be replaced with 
 
-    BigDecimal A = new BigDecimal("0.02");
-    BigDecimal B= new BigDecimal("0.03");
-    BigDecimal C = B.subtract(A);
+    BigDecimal a = new BigDecimal("0.02");
+    BigDecimal b= new BigDecimal("0.03");
+    BigDecimal c = b.subtract(a);
