@@ -1,4 +1,4 @@
-#Development Guidelines
+#Programming Guidelines
 
 ## Add comments
 Add comment to code help other contributors to understand better the code
