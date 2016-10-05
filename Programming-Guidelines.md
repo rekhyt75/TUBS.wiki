@@ -15,21 +15,22 @@ For recipe calculation and in general for mathematical operation  BigDecimal and
 Primitives can be used where precision is not required or data is not showed onto GUI.
 
 The following code is OK.
-for(int i=1; i<11; i++){
+
+    for(int i=1; i<11; i++){
         System.out.println("Count is: " + i);
-}
+    }
 
 
-The following code is not valid.
-> double a = 0.02;
+The following code is NOT valid.
 
-> double b = 0.03;
+    double a = 0.02;
+    double b = 0.03;
+    double c = b - a;
 
-> double c = b - a;
 
 because the value of c is 0.009999999999999998 
 and must be replaced with 
 
-BigDecimal A = new BigDecimal("0.02");
-BigDecimal B= new BigDecimal("0.03");
-BigDecimal C = B.subtract(A);
+    BigDecimal A = new BigDecimal("0.02");
+    BigDecimal B= new BigDecimal("0.03");
+    BigDecimal C = B.subtract(A);
